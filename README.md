@@ -1,50 +1,50 @@
-# Welcome to your Expo app 👋
+# Platform Chosen and Why 
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+* I chose React Native with Expo for this project. It was a new challenge for me, and Expo simplifies setup compared to vanilla React Native. Additional benefits include:
 
-## Get started
+* Hot reloading for rapid development.
 
-1. Install dependencies
+* Cross-platform support for Android and iOS out of the box.
 
-   ```bash
-   npm install
-   ```
+* Built-in libraries that simplify tasks like camera access, push notifications, and asset management.
 
-2. Start the app
+# Setup & Run Instructions
 
-   ```bash
-   npx expo start
-   ```
+To run the app:
 
-In the output, you'll find options to open the app in a
+Install dependencies:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+```npm install```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
+Start Expo:
 
-When you're ready, run:
+```npx expo start```
 
-```bash
-npm run reset-project
-```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+or
 
-## Learn more
+```npm run start```
 
-To learn more about developing your project with Expo, look at the following resources:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Open the app on an Android emulator or physical device using the Expo Go app.
 
-## Join the community
+# Design Decisions (State, Navigation, Validation)
 
-Join our community of developers creating universal apps.
+## State Management:
+* I used Redux Toolkit for predictable state management and to keep the app scalable and maintainable. UI and logic are separated for reusability.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Navigation:
+
+* I used React Navigation, which required extra setup with Expo but provides flexible and robust navigation patterns.
+
+## Validation:
+* I used Yup for form validation to ensure consistent and declarative validation rules.
+
+# Improvements with More Time
+
+* Add more unit and integration tests to ensure app stability.
+
+* Enhance UX/UI with animations and smoother interactions.
+
+* Optimize performance and handle edge cases for a production-ready app.
